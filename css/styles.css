@@ -1,0 +1,78 @@
+@import url('normalize.css');
+@import url('reset.css');
+
+
+:root{
+    /* font size big and small */
+    --font-size-big: 32px;
+    --font-size-small: 16px;
+}
+
+
+.container {
+    height: 100dvh;
+    background-color: #E6EFFF;
+    font-family: Inter, sans-serif;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.header__index {
+    display: flex;
+    flex-direction: column;
+
+    gap: 130px;
+    align-items: center;
+    width: 393px;
+    height: 854px;
+    background-image: url('../img/fondoSillin.avif');
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    gap: 20px;
+
+}
+
+a {
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    color: white;
+    padding: 10px 8px;
+    font-size: 32px;
+    border-radius: 10px;
+    background-color: #2172FF;  
+    gap: 35px;
+    
+}
+
+.btnCatalogo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+   }
+
+.btnCatalogo .ver {
+    font-size: 16px;
+}
+
+.btnCatalogo .catalogo {
+    font-size: 32px;
+}
+
+
+/* ESTILOS DE CATALOGO */
