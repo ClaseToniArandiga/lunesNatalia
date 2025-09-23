@@ -3,11 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="css/styles.css">
 
     <title>Contacto</title>
 </head>
 <body>
+    <div class="cointainer__contacto">
+
+        <header>
+            <img src="img/svg/logoColor.svg" alt="" href="index.html">
+        </header>
+
+        <main class="main__contacto">
+            <picture>
+            <!-- Smartphone: <768px -->
+            <source 
+                media="(max-width: 767px)"
+                srcset="img/smartphone/contactoBanner1x.avif 1x,
+                        img/smartphone/contactoBanner2x.avif 2x,
+                        img/smartphone/contactoBanner3x.avif 3x"
+                type="image/avif">
+            
+            <!-- Fallback para navegadores sin soporte AVIF -->
+            <img 
+                src="" 
+                class="hero-image"
+                alt="Imagen principal del sitio web"
+                loading="lazy">
+            </picture>
+        </main>
+
+
+        <footer class="footer__contacto">
+                <iframe class="footer__mapa"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3075.7234567890123!2d2.6548!3d39.5696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1297926c6b4a5c3d%3A0x1234567890abcdef!2sC.%20de%20Manacor%2C%20129%2C%20Llevant%2C%2007007%20Palma%2C%20Illes%20Balears%2C%20Spain!5e0!3m2!1sen!2ses!4v1234567890123!5m2!1sen!2ses"
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación en C. de Manacor, 129, Palma">
+                </iframe>
+            </div>
+        </footer>
+            
+            
+        </footer>
+            
+
+
+
+
+    </div>
     
 </body>
-</html>
+</html>...
