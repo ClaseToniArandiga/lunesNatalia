@@ -1,19 +1,22 @@
+/* STYLES */
 @import url('normalize.css');
 @import url('reset.css');
 
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 :root{
     /* font size big and small */
+    --font-family: 'Inter', sans-serif;
     --font-size-big: 32px;
     --font-size-small: 16px;
-    --font-family: @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');;
+    --btn-color: #2172FF;
 }
-
 
 .container {
     height: 100dvh;
     background-color: #E6EFFF;
-    font-family: Inter, sans-serif;
+    font-family: var(--font-family);
     display: flex;
     justify-content: center;
     
@@ -32,58 +35,39 @@
 .header__index {
     display: flex;
     flex-direction: column;
-
     gap: 130px;
     align-items: center;
     width: 393px;
     height: 854px;
-    background-image: url('../img/fondoSillin.avif');
+    background-image: url('../img/smartphone/fondoSillin.avif');
     background-size: cover;
     background-position: center;
     padding: 50px;
     
 }
 
-.logo {
+.header__index-logo {
     display: flex;
     justify-content: center;
 }
 
-.menu {
+.nav__index {
     display: flex;
     flex-direction: column;
-    
     align-items: center;
-    gap: 20px;
-
+    gap: 31px;
 }
 
-a {
-    text-decoration: none;
-    display: flex;
-    justify-content: center;
-    color: white;
+.btnCatalogo, .btnContacto {
+    background-color: var(--btn-color);  
     padding: 10px 8px;
-    font-size: 32px;
     border-radius: 10px;
-    background-color: #2172FF;  
-    gap: 35px;
-    
+    font-size: var(--font-size-big);
 }
 
-.btnCatalogo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+.btnCatalogo__ver {
+    font-size: var(--font-size-small);
    }
-
-.btnCatalogo .ver {
-    font-size: 16px;
-}
-
-.btnCatalogo .catalogo {
-    font-size: 32px;
-}
 
 
 /*
