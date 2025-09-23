@@ -1,19 +1,67 @@
-/* STYLES */
+/* IMPORT STYLES */
 @import url('normalize.css');
 @import url('reset.css');
 
-/* FONT */
+/* FONT, nunca hacerlo así, porque va muy lento  */
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
+/* VARIABLES */
 :root{
-    /* font size big and small */
+    /* colores */
+    --color-primario:var(--btn-color);
+    --color-secundario: #dee9f8;
+    --color-blanco: #f4f4f4;
+    --color-negro: #121212;
+    
+    /* size, anchos, medidas */
+    --size-small: 16px;
+    --tamaño-mediano: 16px;
+    --size-big: 24px;
+    --ancho-contenedor: 1200px;
+
+
+/* VARIABLES MÁS UTILIZADAS */
+    /* asignación de colores */
+    --color-texto: var(--color-negro);
+    --color-texto-btn: var(--color-blanco);
+    --color-fondo-btn: var(--color-primario);
+
+    /* asignación de tamaños */
+    --tam-texto: var(--size-small);
+    --btn-texto: var(--size-big)
+    --btn-border-radius: var(--tam-pequeño)
+
+    /* plaTT variables sin corregir */
     --font-family: 'Inter', sans-serif;
     --font-size-big: 32px;
     --font-size-small: 16px;
     --font-weight-bold: bold;
     --font-weight-light: 200;
     --btn-color: #2172FF;
+    --background-white: #f4f4f4;
+    --color-texto: var(--color-negro);
 }
+
+/* Tipografía */
+.inter-regular {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.inter-light {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+.inter-bold {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
 
 .body{
     font-family: var(--font-family);
@@ -31,7 +79,7 @@
 
 .container__index {
     height: 100dvh;
-    background-color: #E6EFFF;
+    background-color: var(--background-white);
     display: flex;
     justify-content: center;
     
@@ -47,7 +95,6 @@
     background-size: cover;
     background-position: center;
     padding: 50px;
-    
 }
 
 .header__index-logo {
@@ -85,7 +132,7 @@
 */
 
 .container__catalogo {
-    background-color: #f5f5f5;
+    background-color: var(--background-white);
     width: 100dvw;
     display: flex;
     flex-direction: column;
