@@ -10,16 +10,13 @@
     --font-family: 'Inter', sans-serif;
     --font-size-big: 32px;
     --font-size-small: 16px;
+    --font-weight-bold: bold;
+    --font-weight-light: 200;
     --btn-color: #2172FF;
 }
 
-.container {
-    height: 100dvh;
-    background-color: #E6EFFF;
+.body{
     font-family: var(--font-family);
-    display: flex;
-    justify-content: center;
-    
 }
 
 /*
@@ -32,6 +29,13 @@
 .####.##....##.########..########.##.....##
 */
 
+.container__index {
+    height: 100dvh;
+    background-color: #E6EFFF;
+    display: flex;
+    justify-content: center;
+    
+}
 .header__index {
     display: flex;
     flex-direction: column;
@@ -80,21 +84,46 @@
 ..######..##.....##....##....##.....##.########..#######...######....#######.
 */
 
-.cointainer__catalogo {
-    height: 100dvh;
-    background-color: #E6EFFF;
-    font-family: Inter, sans-serif;
+.container__catalogo {
+    background-color: #f5f5f5;
+    width: 100dvw;
     display: flex;
-    justify-content: center;
-    
+    flex-direction: column;
+    align-items: center;
+}
+
+.header__catalogo {
 }
 
 .main__catalogo{
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: 46px 301px 46px;
+    gap: 10px;
+    margin:0 0 30px 0;
 }
 
+.main__catalogo--banner{
+    grid-column: 1 / -1;
+}
 
+.categoriaUno, .categoriaDos, .categoriaTres, .categoriaCuatro {
+    grid-column: 2;
+    gap: 10px;
+}
+
+h2{
+    padding: 10px 0;
+    font-family: var(--font-family);
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-bold);
+}
+
+p{
+    font-family: var(--font-family);
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-light);
+    color: #000000;
+}
 
 /*
 ..######...#######..##....##.########....###.....######..########..#######.
